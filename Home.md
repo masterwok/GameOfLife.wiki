@@ -3,7 +3,6 @@
 I got bored one day and decided to implement Conway's Game of Life as a windows screensaver. I used the optimized algorithm from Michael Abrash's Graphics Programming Black Book (http://www.amazon.com/Michael-Abrashs-Graphics-Programming-Special/dp/1576101746). I keep the screen saver going by dropping multiple circles of differnet radii of alive cells around a point once the population density reaches a certain threshhold this way the life doesn't fizz out.
 
 The screen saver is almost completely configurable. Configurable items include:
-* Cell size
 * Cell Size
 * Seed population density, number of alive cells in the seed generation
 * Max circle radius, maximum radius of the circle that is dropped to keep life going
