@@ -5,9 +5,9 @@ I got bored one day and decided to implement Conway's Game of Life as a windows 
 The screen saver is almost completely configurable. Configurable items include:
 * Cell size
 * Cell Size
-* Seed population density (number of alive cells in the seed generation)
-* Max circle radius (maximum radius of the circle that is dropped to keep life going)
-* Circle drop threshold (drop circle when population density is x percent below seed cell count)
+* Seed population density, number of alive cells in the seed generation
+* Max circle radius, maximum radius of the circle that is dropped to keep life going
+* Circle drop threshold, drop circle when population density is x percent below seed cell count
 * Cell color can be set to a specific RGB using color dialog or set to cycle through colors
 * Max FPS
 
