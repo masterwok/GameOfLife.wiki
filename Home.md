@@ -11,9 +11,13 @@ The screen saver is almost completely configurable. Configurable items include:
 * Cell color can be set to a specific RGB using color dialog or set to cycle through colors
 * Max FPS
 
+### Build
+
 To get started, pull down the code and open the solution file in Visual Studio. Run time parameters include:
 * /c - Open configuration form
 * /s - Start screensaver
 * /p:0000 - Start screen saver using window pointer "0000"
+
+### Install
 
 To install the screen saver, rename the complied binary "GameOfLife.exe" to "GameOfLife.scr" then right-click and choose install. This wil bring up the windows screensaver settings. To configure the screensaver click the "Settings" button. 
