@@ -1,1 +1,1 @@
-# Game of Life Screensaver Wiki
+### Game of Life Screensaver Wiki
